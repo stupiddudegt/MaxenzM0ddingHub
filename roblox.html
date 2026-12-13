@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+
+
+        <title>Roblox</title>
+    </head>
+    <style>
+        h1 {
+            color: lime;
+            font-size: 40px;
+            text-align: center;
+            text-shadow: 0 0 10px lime;
+        }
+        body {
+            background-color: #080D0A;
+            font-family: Cherry Bomb One;
+        }
+        button {
+            background-color: #102719;
+            color: #42FF75;
+            border: 1px solid #42FF75;
+            border-radius: 8px;
+            padding: 10px 40px;
+            display: block;
+            margin: 20px auto;
+            font-family: Cherry Bomb One;
+
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background-color: #42FF75;
+            color: #102719;
+            border: 1px solid #102719;
+            cursor: pointer;
+            transform: scale(1.08);
+            transition: 0.3s;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        h2 {
+    color: #42FF75;
+    text-align: center;
+    text-shadow: 0 0 10px #42FF75;
+    }
+    </style>
+    <script>
+        function checkKey() {
+            let code = document.getElementById("key").value
+
+            if (code === "Th3B3stP4ssw@rdRoblox1425") {
+                window.location.href = "robloxverified.html"
+            }
+        }
+    </script>
+    <body>
+        <h1>Key Needed.</h1>
+        <h2>The Roblox key page</h2>
+        <button onclick="checkKey()">Verify</button>
+        <input type="password" id="key" placeholder="Key...">
+    </body>
+    </html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Admin</title>
+    </head>
+    <style>
+        body {
+            background-color: #080D0A;
+        }
+        input {
+            background: #080D0A;
+            color: #42FF75;
+            border: 1px solid #42FF75;
+            padding: 12px;
+            border-radius: 8px;
+            outline: #42FF75;
+            display: block;
+            margin: 20px auto;
+        }
+        button {
+            background-color: #102719;
+            color: #42FF75;
+            border: 1px solid #42FF75;
+            border-radius: 8px;
+            padding: 10px 40px;
+            display: block;
+            margin: 20px auto;
+            font-family: Cherry Bomb One;
+
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background-color: #42FF75;
+            color: #102719;
+            border: 1px solid #102719;
+            cursor: pointer;
+            transform: scale(1.08);
+            transition: 0.3s;
+        }
+        h1 {
+            color: lime;
+            font-size: 40px;
+            text-align: center;
+            text-shadow: 0 0 10px #42FF75;
+        }
+    </style>
+    <script>
+        function VerifyKey() {
+            let code = document.getElementById("key").value
+
+            if (code === "V3ryPr0t3ctedC0de") {
+                window.location.href = "mainadmin.html"
+            }
+        }
+    </script>
+    <body>
+        <h1>Restricted [NEED KEY]</h1>
+        <input type="password" id="key" placeholder="Admin key...">
+        <button onclick="VerifyKey()">Verify</button>
+    </body>
+</html>
